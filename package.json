@@ -1,0 +1,14 @@
+{
+  "name": "tb-solution-cracha-app",
+  "version": "3.1.0",
+  "description": "Gerador de Crachás - TB Solution ID System",
+  "private": true,
+  "keywords": [
+    "cracha",
+    "badge",
+    "generator",
+    "tb-solution"
+  ],
+  "author": "TB Solution",
+  "license": "MIT"
+}
